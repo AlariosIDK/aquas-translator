@@ -1,4 +1,4 @@
-# Aqua Traslate
+# Aqua's Translator
 
 Traductor para Windows pensado para servidores de rol en inglés (FiveM, RedM, GTA RP, SA-MP). Corre en segundo plano y traduce lo que escribes dentro del chat del juego usando **Groq (Qwen)** o **Google Gemini**. Si configuras una clave de respaldo y la principal falla, cambia solo a la otra.
 
@@ -84,7 +84,7 @@ Puedes sacar una de estas dos, o las dos si quieres tener respaldo:
 > El programa no trae claves: cada persona usa la suya.
 
 ### 3. Configura y abre el programa
-1. Descarga `AquaTraslate.exe` y guárdalo en una carpeta cualquiera de tu PC.
+1. Descarga `AquasTranslator.exe` y guárdalo en una carpeta cualquiera de tu PC.
 2. Ábrelo con doble clic. Si salta el aviso de Windows SmartScreen (el ejecutable no está firmado digitalmente), pulsa **Más información** -> **Ejecutar de todas formas**.
 3. En la ventana que se abre:
    - Pega tu clave de **Google Gemini** o **Groq** en el campo de API Key (y la segunda en *Fallback API Key* si quieres respaldo).
@@ -95,7 +95,7 @@ Puedes sacar una de estas dos, o las dos si quieres tener respaldo:
 
 ## Archivos del repositorio
 
-- **`AquaTraslate.exe`**: ejecutable de Windows, no hace falta instalar nada más.
+- **`AquasTranslator.exe`**: ejecutable de Windows, no hace falta instalar nada más.
 - **`config.example.json`**: plantilla de configuración sin claves (al guardar desde la app se crea tu `config.json` local).
 - **`LICENSE`**: condiciones de uso (código cerrado).
 
@@ -103,4 +103,4 @@ Puedes sacar una de estas dos, o las dos si quieres tener respaldo:
 
 Copyright (c) 2026 **Alarios**. Todos los derechos reservados.
 
-Aqua Traslate es software de código cerrado. Puedes descargar y usar el ejecutable oficial para uso personal. No está permitido redistribuirlo, revenderlo, modificarlo ni hacerle ingeniería inversa. Más detalles en [LICENSE](LICENSE).
+Aqua's Translator es software de código cerrado. Puedes descargar y usar el ejecutable oficial para uso personal. No está permitido redistribuirlo, revenderlo, modificarlo ni hacerle ingeniería inversa. Más detalles en [LICENSE](LICENSE).
