@@ -1,0 +1,17 @@
+# Claves y configuracion personal (NO subir a Git)
+config.json
+config_backup.json
+
+# Cache y logs locales
+cache.json
+error.log
+live_debug.log
+
+# Archivos de prueba y temporales
+payload.json
+rp_test.json
+*.running_prev
+*.tmp
+
+# Copias de seguridad locales
+backup_*/
