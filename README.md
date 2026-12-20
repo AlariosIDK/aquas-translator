@@ -2,29 +2,23 @@
 
 Traductor para Windows pensado para servidores de rol en inglés (FiveM, RedM, GTA RP, SA-MP). Corre en segundo plano y traduce lo que escribes dentro del chat del juego usando **Groq (Qwen)** o **Google Gemini**. Si configuras una clave de respaldo y la principal falla, cambia solo a la otra.
 
----
-
 ## Cómo se usa dentro del juego
 
 1. Abre el chat del juego (por ejemplo, `T` en FiveM).
 2. Escribe la frase en español:
    > `Oye hermano, baja el arma o te vuelo la cabeza`
-3. Pulsa **`F9`** (se puede cambiar):
-   - Selecciona el texto (`Ctrl+A`) y lo copia (`Ctrl+C`).
-   - Lo traduce a un inglés natural según el estilo de rol que elegiste.
-   - Lo pega de vuelta en el chat (`Ctrl+V`):
+3. Pulsa **`F9`** (se puede cambiar). El programa selecciona el texto (`Ctrl+A`), lo copia (`Ctrl+C`), lo traduce a un inglés natural según el estilo de rol que elegiste y lo pega de vuelta en el chat (`Ctrl+V`):
    > `Yo bro, drop the gun or I'll blow your head off!`
-   - Suena un aviso corto si tienes el sonido activado.
+
+   Si tienes el sonido activado, oirás un aviso corto.
 4. Pulsa `Enter` para enviarlo, o activa *Auto-Enter* en la configuración para que se mande solo.
 
 ### Comandos de rol (`/me`, `/do`, `/ooc`)
 
-Detecta los comandos de rol y deja el prefijo tal cual; solo traduce la acción:
+Si el mensaje empieza con un comando de rol, el prefijo se queda tal cual y solo se traduce la acción:
 
 - `/me saca un arma del bolsillo y le apunta` -> `/me pulls a gun out of his pocket and aims at him`
 - `/do Se vería sangre en el suelo` -> `/do Blood would be visible on the ground`
-
----
 
 ## Teclas rápidas
 
@@ -36,27 +30,25 @@ Detecta los comandos de rol y deja el prefijo tal cual; solo traduce la acción:
 | **`F11` / `Ctrl+F11`** | **Traducción en vivo:** muestra u oculta el recuadro sobre la pantalla, o entra en modo ajuste (ver abajo). |
 | **Icono en la bandeja** | Junto al reloj de Windows. Desde ahí pausas el programa, ves el historial o abres la configuración. |
 
----
-
 ## Traducción en vivo de la pantalla
 
-Colocas un recuadro sobre cualquier zona de la pantalla (chat, subtítulos, menús, diálogos) y traduce al español lo que vaya apareciendo ahí cada vez que cambia. Usa letra con contorno y respeta el color de cada línea. Los clics atraviesan el recuadro, así que puedes seguir jugando normal.
+Colocas un recuadro sobre cualquier zona de la pantalla (chat, subtítulos, menús, diálogos) y traduce al español lo que vaya apareciendo ahí cada vez que cambia. La letra lleva contorno y respeta el color de cada línea. Los clics atraviesan el recuadro, así que puedes seguir jugando con normalidad.
 
 | Tecla | Qué hace |
 |---|---|
 | **`F11`** | Muestra u oculta el recuadro. |
 | **`Ctrl+F11`** | **Modo ajuste:** muévelo, cambia su tamaño desde los bordes, usa la **rueda** para el tamaño de letra, **Ctrl+rueda** para la opacidad del fondo y **clic derecho** para más opciones. **Doble clic o Enter** para fijarlo. |
 
-**Pegado al juego, no a toda la pantalla:** cuando fijes el recuadro, haz clic en el juego. Queda sujeto a esa ventana: se mantiene encima del juego, pero si cambias a otra app, esa app lo tapa. Si minimizas o cierras el juego, se oculta con él. Para usarlo en otro juego, pulsa `Ctrl+F11`, muévelo y fíjalo de nuevo.
+Cuando fijes el recuadro, haz clic en el juego para que quede sujeto a esa ventana. Se mantiene encima del juego, pero si cambias a otra app, esa app lo tapa. Si minimizas o cierras el juego, se oculta con él. Para usarlo en otro juego, pulsa `Ctrl+F11`, muévelo y fíjalo de nuevo.
 
-**OBS, Discord y capturas:** por defecto el recuadro no aparece en streams ni capturas (así lee el texto limpio que hay debajo). Si quieres que se vea en stream, ve a la bandeja y activa **"Mostrar el recuadro en stream / capturas"** (también está en el clic derecho del modo ajuste). Con esa opción captura directo de la ventana del juego; si el juego no lo permite, el recuadro se oculta un instante al leer y se nota un parpadeo leve.
+**OBS, Discord y capturas:** por defecto el recuadro no aparece en streams ni capturas (así lee el texto limpio que hay debajo). Si quieres que se vea en stream, ve a la bandeja y activa **"Mostrar el recuadro en stream / capturas"** (también está en el clic derecho del modo ajuste). Con esa opción, el programa captura directamente la ventana del juego; si el juego no lo permite, el recuadro se oculta un instante al leer y se nota un parpadeo leve.
 
-**Tip:** cuanto más justo quede el recuadro alrededor del texto, más rápido y mejor traduce.
+Ajusta el recuadro lo más posible al texto: traduce más rápido y mejor.
 
 ### Requisitos de este modo
 - El juego tiene que estar en **ventana sin bordes** (*Borderless*). En pantalla completa exclusiva Windows bloquea dibujar encima y capturar la imagen.
 - **Windows 10 (versión 2004) o más nuevo** para que el recuadro no se capture a sí mismo. En versiones anteriores funciona, pero parpadea un poco.
-- Cada vez que cambia el texto dentro del recuadro se envía una petición a la IA (como mucho cada 1,2 s; se ajusta en `config.json` -> `LiveMinIntervalMs`). Si usas una cuenta gratuita y el texto cambia muy seguido, puede saltar límite de peticiones; el programa reintenta solo.
+- Cada vez que cambia el texto dentro del recuadro se envía una petición a la IA (como mucho cada 1,2 s; se ajusta en `config.json` -> `LiveMinIntervalMs`). Si usas una cuenta gratuita y el texto cambia muy seguido, puedes llegar al límite de peticiones; el programa reintenta solo.
 - Si algo falla, revisa `live_debug.log` (junto al `.exe`). Ahí queda cada lectura, la respuesta de la IA y la ventana a la que se pegó el recuadro.
 
 ### Solo SA-MP (opcional)
@@ -64,8 +56,6 @@ En la bandeja ve a *Traducción en vivo: qué leer* -> **Solo SA-MP: archivo cha
 
 ### Opciones en `config.json`
 `LiveChatHotkey`, `LiveEditHotkey`, `LiveSource` (`screen` / `samp`), `LiveFontSize`, `LiveBgOpacity` (0-100), `LiveMinIntervalMs`, `LiveShowInCapture`, `LiveSampLogPath`.
-
----
 
 ## Estilos de rol
 
@@ -77,8 +67,6 @@ Desde la configuración puedes elegir el tono del personaje:
 - **Cotidiano / Civil:** inglés normal de calle para civiles, mecánicos o tiendas.
 - **Viejo Oeste (RedM):** vocabulario de finales del siglo XIX (*partner, reckon, sheriff*).
 - **Mafioso / Alta sociedad:** trato formal y frío para crimen organizado.
-
----
 
 ## Cómo ponerlo a funcionar
 
@@ -93,7 +81,7 @@ Puedes sacar una de estas dos, o las dos si quieres tener respaldo:
 - **Google Gemini:** entra en [Google AI Studio](https://aistudio.google.com/app/apikey), inicia sesión con tu cuenta de Google, pulsa **Create API key** y copia la clave.
 - **Groq (Qwen):** entra en [Groq Console](https://console.groq.com/keys), inicia sesión, crea una clave nueva y cópiala.
 
-> Este programa **no trae claves incluidas**. Cada persona usa la suya.
+> El programa no trae claves: cada persona usa la suya.
 
 ### 3. Configura y abre el programa
 1. Descarga `AquaTraslate.exe` y guárdalo en una carpeta cualquiera de tu PC.
@@ -105,15 +93,11 @@ Puedes sacar una de estas dos, o las dos si quieres tener respaldo:
 4. Si prefieres hacerlo antes de abrirlo, renombra `config.example.json` a `config.json`, pega tu clave en `"ApiKey"` y guarda.
 5. El programa queda minimizado en la bandeja del sistema (junto al reloj), listo para usar dentro del juego.
 
----
-
 ## Archivos del repositorio
 
 - **`AquaTraslate.exe`**: ejecutable de Windows, no hace falta instalar nada más.
 - **`config.example.json`**: plantilla de configuración sin claves (al guardar desde la app se crea tu `config.json` local).
 - **`LICENSE`**: condiciones de uso (código cerrado).
-
----
 
 ## Licencia (código cerrado)
 
