@@ -1,125 +1,122 @@
-# 🎮 Aqua Traslate (FiveM / RedM / GTA RP / SA-MP)
+# Aqua Traslate
 
-Programa nativo de Windows diseñado para **servidores de rol en inglés**. Funciona en segundo plano de forma silenciosa y traduce tus frases directamente dentro del chat del juego en milisegundos usando IA de **Groq (Qwen)** o **Google Gemini** (con respaldo automático entre ambas si configuras una clave de respaldo).
-
----
-
-## ⚡ ¿Cómo funciona dentro del juego?
-
-1. Abres el chat del juego (por ejemplo presionando `T` en FiveM).
-2. Escribes lo que vas a decir en **español**:
-   > *Ejemplo:* `Oye hermano, baja el arma o te vuelo la cabeza`
-3. Presionas la tecla rápida (por defecto **`F9`**):
-   - El programa selecciona tu texto (`Ctrl+A`), lo copia (`Ctrl+C`).
-   - Gemini lo traduce al instante al inglés de rol con jerga callejera y naturalidad.
-   - Pega automáticamente la traducción en el chat (`Ctrl+V`):
-   > *Resultado en el chat:* `Yo bro, drop the gun or I'll blow your head off!`
-   - Escuchas un suave sonido de confirmación.
-4. Presionas `Enter` para enviar (o activas la opción de *Auto-Enter* en configuración para que lo envíe de inmediato).
-
-### ✨ Soporte exclusivo para comandos de rol (`/me`, `/do`, `/ooc`)
-Si usas comandos de acción de rol, el programa los detecta y mantiene el comando intacto, traduciendo únicamente la acción:
-- `/me saca un arma del bolsillo y le apunta` ➡️ `/me pulls a gun out of his pocket and aims at him`
-- `/do Se vería sangre en el suelo` ➡️ `/do Blood would be visible on the ground`
+Traductor para Windows pensado para servidores de rol en inglés (FiveM, RedM, GTA RP, SA-MP). Corre en segundo plano y traduce lo que escribes dentro del chat del juego usando **Groq (Qwen)** o **Google Gemini**. Si configuras una clave de respaldo y la principal falla, cambia solo a la otra.
 
 ---
 
-## 🛠️ Controles y Teclas Rápidas
+## Cómo se usa dentro del juego
 
-| Tecla | Acción |
+1. Abre el chat del juego (por ejemplo, `T` en FiveM).
+2. Escribe la frase en español:
+   > `Oye hermano, baja el arma o te vuelo la cabeza`
+3. Pulsa **`F9`** (se puede cambiar):
+   - Selecciona el texto (`Ctrl+A`) y lo copia (`Ctrl+C`).
+   - Lo traduce a un inglés natural según el estilo de rol que elegiste.
+   - Lo pega de vuelta en el chat (`Ctrl+V`):
+   > `Yo bro, drop the gun or I'll blow your head off!`
+   - Suena un aviso corto si tienes el sonido activado.
+4. Pulsa `Enter` para enviarlo, o activa *Auto-Enter* en la configuración para que se mande solo.
+
+### Comandos de rol (`/me`, `/do`, `/ooc`)
+
+Detecta los comandos de rol y deja el prefijo tal cual; solo traduce la acción:
+
+- `/me saca un arma del bolsillo y le apunta` -> `/me pulls a gun out of his pocket and aims at him`
+- `/do Se vería sangre en el suelo` -> `/do Blood would be visible on the ground`
+
+---
+
+## Teclas rápidas
+
+| Tecla | Qué hace |
 |---|---|
-| **`F9`** *(Configurable)* | **Traducir en Chat (ES ➡️ EN):** Selecciona tu texto en el chat, lo traduce a inglés de rol y lo reemplaza automáticamente. |
-| **`F10`** *(Configurable)* | **Leer texto seleccionado / copiado (EN ➡️ ES):** Selecciona cualquier texto con el ratón o cópialo, y presiona `F10` para ver la traducción en una notificación flotante de Windows. |
-| **`Alt+S`** *(Configurable)* | **Traducir área con el ratón (OCR Visual):** Abre el selector de pantalla para recortar con el ratón cualquier parte del juego (chat, menús, carteles, diálogos) y traducirlo al instante. Presiona `Esc` o clic derecho para cancelar. |
-| **`F11` / `Ctrl+F11`** | **Traducción en vivo:** mostrar/ocultar el recuadro que traduce en tiempo real lo que hay en esa parte de la pantalla / moverlo y cambiar su tamaño (ver abajo). |
-| **Bandeja del sistema** | Icono junto al reloj de Windows para pausar el traductor, ver el historial de rol o abrir la configuración. |
+| **`F9`** (configurable) | **Chat (ES -> EN):** selecciona tu mensaje, lo traduce y lo reemplaza. |
+| **`F10`** (configurable) | **Leer (EN -> ES):** traduce el texto seleccionado o copiado y lo muestra en una ventana flotante. |
+| **`Alt+S`** (configurable) | **Recortar pantalla (OCR):** eliges un área con el ratón (chat, menús, carteles, diálogos) y la traduce. `Esc` o clic derecho para cancelar. |
+| **`F11` / `Ctrl+F11`** | **Traducción en vivo:** muestra u oculta el recuadro sobre la pantalla, o entra en modo ajuste (ver abajo). |
+| **Icono en la bandeja** | Junto al reloj de Windows. Desde ahí pausas el programa, ves el historial o abres la configuración. |
 
 ---
 
-## 📺 Traducción en vivo de la pantalla (cualquier juego o app)
+## Traducción en vivo de la pantalla
 
-Un recuadro que pones encima de cualquier parte de la pantalla (el chat del juego, diálogos, subtítulos, menús…) y que **traduce al español todo el texto que aparezca ahí**, en cuanto cambia. Usa letra sólida con contorno y el color original de cada línea. Los clics lo atraviesan, así que no molesta para jugar.
+Colocas un recuadro sobre cualquier zona de la pantalla (chat, subtítulos, menús, diálogos) y traduce al español lo que vaya apareciendo ahí cada vez que cambia. Usa letra con contorno y respeta el color de cada línea. Los clics atraviesan el recuadro, así que puedes seguir jugando normal.
 
-| Tecla | Acción |
+| Tecla | Qué hace |
 |---|---|
-| **`F11`** | Mostrar / ocultar la traducción en vivo. |
-| **`Ctrl+F11`** | **Modo ajuste:** arrastra el recuadro, estíralo desde los bordes, **rueda** = tamaño de letra, **Ctrl+rueda** = opacidad del fondo, **clic derecho** = opciones. **Doble clic o Enter** para fijarlo. |
+| **`F11`** | Muestra u oculta el recuadro. |
+| **`Ctrl+F11`** | **Modo ajuste:** muévelo, cambia su tamaño desde los bordes, usa la **rueda** para el tamaño de letra, **Ctrl+rueda** para la opacidad del fondo y **clic derecho** para más opciones. **Doble clic o Enter** para fijarlo. |
 
-**Se queda encima del juego, no de todo:** al fijar el recuadro, haz clic en el juego. El recuadro se pega a esa ventana: queda siempre encima del juego, pero si abres otra aplicación, esa aplicación lo tapa igual que al juego. Si minimizas o cierras el juego, desaparece con él. Para pegarlo a otro juego, pulsa `Ctrl+F11`, colócalo y fíjalo de nuevo.
+**Pegado al juego, no a toda la pantalla:** cuando fijes el recuadro, haz clic en el juego. Queda sujeto a esa ventana: se mantiene encima del juego, pero si cambias a otra app, esa app lo tapa. Si minimizas o cierras el juego, se oculta con él. Para usarlo en otro juego, pulsa `Ctrl+F11`, muévelo y fíjalo de nuevo.
 
-**Stream / capturas:** por defecto el recuadro **no sale** en OBS, Discord ni capturas (así la lectura ve el texto original de debajo). Para que tus espectadores lo vean: bandeja → **"Mostrar el recuadro en stream / capturas"** (también en el clic derecho del modo ajuste). Con eso activado, el programa lee la imagen directamente de la ventana del juego. Si el juego no lo permite, el recuadro se oculta un instante en cada lectura y en el stream se nota un parpadeo leve.
+**OBS, Discord y capturas:** por defecto el recuadro no aparece en streams ni capturas (así lee el texto limpio que hay debajo). Si quieres que se vea en stream, ve a la bandeja y activa **"Mostrar el recuadro en stream / capturas"** (también está en el clic derecho del modo ajuste). Con esa opción captura directo de la ventana del juego; si el juego no lo permite, el recuadro se oculta un instante al leer y se nota un parpadeo leve.
 
-**Consejo:** cuanto más ajustado esté el recuadro al texto que quieres traducir, más rápido y mejor lee.
+**Tip:** cuanto más justo quede el recuadro alrededor del texto, más rápido y mejor traduce.
 
-### Requisitos
-- El juego debe estar en **ventana sin bordes** (*Borderless*). En pantalla completa exclusiva Windows no deja dibujar nada encima ni capturar la imagen.
-- **Windows 10 (versión 2004) o más nuevo** para que el recuadro no salga en su propia captura. En versiones antiguas también funciona, pero parpadea un poco.
-- Cada vez que cambia el texto de dentro del recuadro se hace una petición a la IA (como mucho cada 1,2 s; ajustable en `config.json` → `LiveMinIntervalMs`). Con la capa gratuita, si el texto cambia muy rápido puede salir un aviso de límite y se reintenta solo.
-- Si algo no va bien, el archivo `live_debug.log` (junto al .exe) registra cada lectura, lo que respondió la IA y a qué ventana se pegó el recuadro.
+### Requisitos de este modo
+- El juego tiene que estar en **ventana sin bordes** (*Borderless*). En pantalla completa exclusiva Windows bloquea dibujar encima y capturar la imagen.
+- **Windows 10 (versión 2004) o más nuevo** para que el recuadro no se capture a sí mismo. En versiones anteriores funciona, pero parpadea un poco.
+- Cada vez que cambia el texto dentro del recuadro se envía una petición a la IA (como mucho cada 1,2 s; se ajusta en `config.json` -> `LiveMinIntervalMs`). Si usas una cuenta gratuita y el texto cambia muy seguido, puede saltar límite de peticiones; el programa reintenta solo.
+- Si algo falla, revisa `live_debug.log` (junto al `.exe`). Ahí queda cada lectura, la respuesta de la IA y la ventana a la que se pegó el recuadro.
 
-### Opcional: SA-MP
-En la bandeja → *Traducción en vivo: qué leer* → **Solo SA-MP: archivo chatlog.txt**, lee el chat de SA-MP directamente del archivo `Documentos\GTA San Andreas User Files\SAMP\chatlog.txt` (otra ruta: `config.json` → `LiveSampLogPath`).
+### Solo SA-MP (opcional)
+En la bandeja ve a *Traducción en vivo: qué leer* -> **Solo SA-MP: archivo chatlog.txt**. Lee directo de `Documentos\GTA San Andreas User Files\SAMP\chatlog.txt`. Si lo tienes en otra ruta, cámbiala en `config.json` -> `LiveSampLogPath`.
 
-### Ajustes en `config.json`
+### Opciones en `config.json`
 `LiveChatHotkey`, `LiveEditHotkey`, `LiveSource` (`screen` / `samp`), `LiveFontSize`, `LiveBgOpacity` (0-100), `LiveMinIntervalMs`, `LiveShowInCapture`, `LiveSampLogPath`.
 
 ---
 
-## 🎭 Estilos de Rol disponibles
+## Estilos de rol
 
-En la ventana de configuración puedes cambiar el tono según tu personaje:
-- 🗡️ **Medieval / Fantasía (Estilo The Witcher / Skyrim):** Lenguaje natural, creíble y con ambientación de época sin caer en modismos antiguos exagerados (sin *thee/thou/beseech*). Prohibidas palabras del siglo XXI (*OK, cool, bro*), usando alternativas naturales como *Alright, Understood, Very well*. Despedidas directas: *"nos vemos luego"* ➡️ *"I'll see you later"*.
-- 🔫 **Pandillero / Callejero (Street & Gangs):** Ideal para bandas, barrios, mafia callejera (usa jerga como *yo, bro, homie, cops, bust*).
-- 🚓 **Policial / Legal / EMS:** Vocabulario formal para agentes de policía, radio 10-codes, médicos y abogados.
-- 👤 **Cotidiano / Civil:** Para civiles normales, mecánicos, tiendas (inglés conversacional moderno).
-- 🤠 **Viejo Oeste (RedM):** Vocabulario de finales del siglo XIX para Red Dead Redemption RP (*partner, reckon, sheriff*).
-- 💼 **Mafioso / Alta Sociedad:** Diálogos sofisticados pero intimidantes para mafia organizada.
+Desde la configuración puedes elegir el tono del personaje:
 
----
-
-## 🚀 Cómo ponerlo en marcha (paso a paso)
-
-### 1. Requisitos
-- **Windows 10 (versión 2004 o superior)** o **Windows 11**.
-- Una **API key propia** (gratuita) de **Google Gemini** o de **Groq**.
-- El juego en modo **ventana sin bordes** (*Borderless*) si usas la traducción en vivo o el recorte de pantalla.
-
-### 2. Obtener tu clave API gratuita
-Puedes usar cualquiera de estas dos (o ambas para respaldo automático):
-
-- **Google Gemini:**
-  1. Entra en [Google AI Studio](https://aistudio.google.com/app/apikey).
-  2. Inicia sesión con tu cuenta de Google.
-  3. Haz clic en **"Create API key"** y copia la clave generada.
-- **Groq (Qwen):**
-  1. Entra en [Groq Console](https://console.groq.com/keys).
-  2. Inicia sesión o crea una cuenta.
-  3. Crea una nueva clave y cópiala.
-
-> **Importante:** Este programa **no incluye claves API**. Cada usuario debe configurar la suya.
-
-### 3. Configurar y ejecutar
-1. Descarga `AquaTraslate.exe` y colócalo en una carpeta de tu PC.
-2. Ejecuta **`AquaTraslate.exe`** haciendo doble clic. *(Si Windows SmartScreen muestra un aviso porque no está firmado digitalmente, haz clic en "Más información" → "Ejecutar de todas formas".)*
-3. En la ventana de configuración:
-   - Pega tu clave de **Google Gemini** o **Groq** en el campo de API Key (y opcionalmente la otra como respaldo en *Fallback API Key*).
-   - Elige el **estilo de rol** que prefieras y las **teclas rápidas** (`F9`, `F10`, `Alt+S`, etc.).
-   - Haz clic en **"Guardar y Activar"**.
-4. *(Opcional)* También puedes renombrar `config.example.json` a `config.json`, pegar tu clave en `"ApiKey"` y guardar antes de abrir el programa.
-5. El programa se minimizará a la **bandeja del sistema** (junto al reloj de Windows) y quedará listo para usarse dentro del juego.
+- **Medieval / Fantasía (estilo The Witcher / Skyrim):** natural y de época, sin arcaísmos exagerados (*thee*, *thou*, *beseech*). Evita expresiones modernas (*OK, cool, bro*) y usa otras acordes (*Alright, Understood, Very well*). Por ejemplo, *"nos vemos luego"* queda *"I'll see you later"*.
+- **Pandillero / Callejero:** jerga de barrio y bandas (*yo, bro, homie, cops, bust*).
+- **Policial / Legal / EMS:** registro formal, códigos de radio (10-codes), médicos y abogados.
+- **Cotidiano / Civil:** inglés normal de calle para civiles, mecánicos o tiendas.
+- **Viejo Oeste (RedM):** vocabulario de finales del siglo XIX (*partner, reckon, sheriff*).
+- **Mafioso / Alta sociedad:** trato formal y frío para crimen organizado.
 
 ---
 
-## 📁 Archivos incluidos
+## Cómo ponerlo a funcionar
 
-- **`AquaTraslate.exe`**: Programa ejecutable de Windows (no requiere instalar dependencias).
-- **`config.example.json`**: Plantilla de configuración sin claves (al guardar desde el programa se genera tu `config.json` local).
-- **`LICENSE`**: Términos de uso (software de código cerrado).
+### 1. Qué necesitas
+- **Windows 10 (2004 o superior)** o **Windows 11**.
+- Una **API key gratuita** de **Google Gemini** o **Groq**.
+- El juego en **ventana sin bordes** (*Borderless*) si vas a usar la traducción en vivo o el recorte de pantalla.
+
+### 2. Consigue tu API key
+Puedes sacar una de estas dos, o las dos si quieres tener respaldo:
+
+- **Google Gemini:** entra en [Google AI Studio](https://aistudio.google.com/app/apikey), inicia sesión con tu cuenta de Google, pulsa **Create API key** y copia la clave.
+- **Groq (Qwen):** entra en [Groq Console](https://console.groq.com/keys), inicia sesión, crea una clave nueva y cópiala.
+
+> Este programa **no trae claves incluidas**. Cada persona usa la suya.
+
+### 3. Configura y abre el programa
+1. Descarga `AquaTraslate.exe` y guárdalo en una carpeta cualquiera de tu PC.
+2. Ábrelo con doble clic. Si salta el aviso de Windows SmartScreen (el ejecutable no está firmado digitalmente), pulsa **Más información** -> **Ejecutar de todas formas**.
+3. En la ventana que se abre:
+   - Pega tu clave de **Google Gemini** o **Groq** en el campo de API Key (y la segunda en *Fallback API Key* si quieres respaldo).
+   - Elige el estilo de rol y las teclas que te resulten cómodas.
+   - Pulsa **Guardar y Activar**.
+4. Si prefieres hacerlo antes de abrirlo, renombra `config.example.json` a `config.json`, pega tu clave en `"ApiKey"` y guarda.
+5. El programa queda minimizado en la bandeja del sistema (junto al reloj), listo para usar dentro del juego.
 
 ---
 
-## 🔒 Licencia — Código cerrado
+## Archivos del repositorio
+
+- **`AquaTraslate.exe`**: ejecutable de Windows, no hace falta instalar nada más.
+- **`config.example.json`**: plantilla de configuración sin claves (al guardar desde la app se crea tu `config.json` local).
+- **`LICENSE`**: condiciones de uso (código cerrado).
+
+---
+
+## Licencia (código cerrado)
 
 Copyright (c) 2026 **Alarios**. Todos los derechos reservados.
 
-Este programa es de **código cerrado** (no es open source). Se permite descargar y usar el ejecutable oficial para uso personal; no está permitido redistribuir, revender, modificar ni realizar ingeniería inversa del software. Consulta el archivo [LICENSE](LICENSE) para más detalles.
+Aqua Traslate es software de código cerrado. Puedes descargar y usar el ejecutable oficial para uso personal. No está permitido redistribuirlo, revenderlo, modificarlo ni hacerle ingeniería inversa. Más detalles en [LICENSE](LICENSE).
