@@ -39,7 +39,7 @@ Colocas un recuadro sobre cualquier zona de la pantalla (chat, subtítulos, men�
 | **`F11`** | Muestra u oculta el recuadro. |
 | **`Ctrl+F11`** | **Modo ajuste:** muévelo, cambia su tamaño desde los bordes, usa la **rueda** para el tamaño de letra, **Ctrl+rueda** para la opacidad del fondo y **clic derecho** para más opciones. **Doble clic o Enter** para fijarlo. |
 
-**Cómo funciona:** el texto se lee en tu propio PC con el OCR de Windows y solo se envían a la IA los mensajes nuevos. Mientras llega la traducción se ve el original atenuado (y un puntito azul en la esquina). Lo que ya está en español se muestra tal cual, y lo repetido sale de memoria, así que no gastan peticiones.
+**Cómo funciona:** el texto se lee en tu propio PC con el OCR de Windows y solo se envían a la IA los mensajes nuevos, junto con hasta 7 anteriores como contexto para que entienda la escena y el slang. Mientras llega la traducción se ve el original atenuado (y un puntito azul en la esquina). Lo que ya está en español se muestra tal cual, y lo repetido sale de memoria, así que no gastan peticiones.
 
 Cuando fijes el recuadro, haz clic en el juego. Queda sujeto a esa ventana: se mantiene encima del juego, pero si cambias a otra app, esa app lo tapa. Si minimizas o cierras el juego, se oculta con él. Para usarlo en otro juego, pulsa `F11` con ese juego delante y el recuadro se pasa a él.
 
@@ -52,7 +52,7 @@ Ajusta el recuadro lo más posible al texto: traduce más rápido y mejor.
 - **Windows 10 (versión 2004) o más nuevo** para que el recuadro no se capture a sí mismo. En versiones anteriores funciona, pero parpadea un poco.
 - Un idioma con OCR instalado en Windows (el español o el inglés ya lo traen). Sin él también funciona, pero la IA tiene que leer la imagen completa y tarda bastante más.
 - **Cupo gratuito:** Gemini gratis permite pocas peticiones por minuto. Si el chat va muy rápido, el programa junta varios mensajes en cada petición. Una **clave de respaldo distinta** (otra cuenta de Google o Groq) suma cupo; repetir la misma clave no sirve.
-- **Varias claves:** en cualquiera de los dos campos puedes poner varias separadas por comas. Si una falla o se queda sin cupo, se usa otra. Groq es la más rápida.
+- **Varias claves:** en cualquiera de los dos campos puedes poner varias separadas por comas. Si una falla o se queda sin cupo, se usa otra. Groq es la más rápida; en la traducción en vivo se prefiere Gemini, que suena más natural, y Groq queda de respaldo.
 - Si algo falla, revisa `live_debug.log` (junto al `.exe`): modo de captura, tiempos de cada traducción y errores de la IA.
 
 ### Solo SA-MP (opcional)
